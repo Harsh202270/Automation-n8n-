@@ -12,7 +12,10 @@ const sendBtn = document.getElementById("sendBtn");
 // ===================================
 
 // Keep your existing webhook URL
-const webhookURL = "https://cloud.activepieces.com/api/v1/webhooks/YwYVMJPGO9NrZIXOKKC4F";
+const webhookURL = "https://cloud.activepieces.com/api/v1/webhooks/LTorKnfZ7wofP8DqrYkWm/sync";
+
+// const webhookURL = "https://cloud.activepieces.com/api/v1/webhooks/LTorKnfZ7wofP8DqrYkWm/test";
+// "https://cloud.activepieces.com/api/v1/webhooks/YwYVMJPGO9NrZIXOKKC4F";
     // "https://anjeshkumar1234.app.n8n.cloud/webhook-test/233f1c67-d65a-451a-862d-fbbc1f3cfc92";
 
 // ===================================
